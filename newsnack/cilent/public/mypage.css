@@ -1,0 +1,82 @@
+/* 기본 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h3 {
+    text-align: center;
+    color: #ff3b3f;
+    margin-bottom: 20px;
+}
+
+/* 마이페이지 컨테이너 */
+.mypage-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* 유저 정보 */
+.user-info {
+    margin-bottom: 30px;
+}
+
+.user-info p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.user-info .status {
+    font-weight: bold;
+    color: #28a745;
+}
+
+/* 버튼 스타일 */
+.mypage-buttons {
+    display: flex;
+    flex-direction: column;
+}
+
+.mypage-buttons button {
+    padding: 12px;
+    background-color: #ff3b3f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.mypage-buttons button:hover {
+    background-color: #e02a2d;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 480px) {
+    .mypage-container {
+        padding: 20px;
+        width: 90%;
+    }
+
+    .mypage-buttons button {
+        font-size: 14px;
+    }
+}

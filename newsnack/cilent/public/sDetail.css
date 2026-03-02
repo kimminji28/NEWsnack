@@ -1,0 +1,156 @@
+/* 기본 설정 */
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h3 {
+    text-align: center;
+    color: black;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+/* 상품 등록 폼 */
+.product-register {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-register h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: black;
+}
+
+.product-register label {
+    font-size: 16px;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+.product-register input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.product-register button {
+    padding: 10px 20px;
+    background-color: #ff3b3f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-right: 10px;
+}
+
+.product-register button:hover {
+    background-color: #e02a2d;
+}
+
+/* 상품 목록 */
+.product-list {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-list h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #ff3b3f;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+table th {
+    background-color: #ff3b3f;
+    color: white;
+}
+
+table td img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+table td button {
+    padding: 5px 10px;
+    background-color: #ff3b3f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+table td button:hover {
+    background-color: #e02a2d;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    .product-register {
+        padding: 15px;
+    }
+
+    .product-register input,
+    .product-register button {
+        font-size: 14px;
+    }
+
+    table th,
+    table td {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    table img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .product-register button {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    table {
+        margin-top: 20px;
+    }
+}

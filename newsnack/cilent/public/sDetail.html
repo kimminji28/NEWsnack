@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>과자 사이트 관리자 페이지</title>
+    <link rel="stylesheet" href="sDetail.css" />
+  </head>
+
+  <body>
+    <h3>관리자 페이지</h3>
+
+    <!-- 상품 등록 폼 -->
+    <section class="product-register">
+      <h4>상품 등록·수정·삭제</h4>
+      <form id="productForm">
+        <label for="productName">상품명:</label>
+        <input type="text" id="productName" name="productName" required /><br />
+
+        <label for="productPrice">가격:</label>
+        <input
+          type="number"
+          id="productPrice"
+          name="productPrice"
+          required
+        /><br />
+
+        <label for="productImage">상품 이미지 URL:</label>
+        <input
+          type="text"
+          id="productImage"
+          name="productImage"
+          required
+        /><br />
+
+        <button type="button">상품조회</button>
+        <button type="button">상품등록</button>
+        <button type="button">상품수정</button>
+        <button type="button">상품삭제</button>
+      </form>
+    </section>
+
+    <!-- 상품 목록 표시 -->
+    <section class="product-list">
+      <h4>상품 목록</h4>
+      <table id="productTable">
+        <thead>
+          <tr>
+            <th>상품번호</th>
+            <th>상품명</th>
+            <th>상품설명</th>
+            <th>가격</th>
+            <th>이미지</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- 동적으로 상품 목록이 추가됩니다 -->
+        </tbody>
+      </table>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>김호두루미 - 관리자</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+
+  <body>
+    <div id="container">
+    <header class="main-header">
+      <div class="header-top">
+        <h1 class="logo">관리자 페이지
+        </h1>
+
+        <div class="user-menu">
+          <a href="main.html" class="move-main">메인페이지</a>
+          <a href="admin.html" class="admin-link">로그아웃</a>
+        </div>
+      </div>
+
+      <div class="search-container">
+        <div class="search-bar-wrapper">
+          <input id="in"
+            type="text"
+            class="search-bar"
+            placeholder="상품명을 입력하세요"
+          />
+          <button class="search-btn">🔍</button>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li class="category-btn">카테고리</li>
+          <li><a href="#" class="active">상품관리</a></li>
+          <li><a href="#">회원관리</a></li>
+          <li><a href="#">주문관리</a></li>
+          <li><a href="#">공지관리</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-box">
+        <h2>관리자 페이지</h2>
+        <p>상품 등록 / 수정 / 삭제 기능을 관리할 수 있습니다.</p>
+
+        <div class="admin-btn-group">
+          <a href="product.html" class="admin-btn insert-btn"
+            >상품 등록</a
+          >
+          <a href="update.html" class="admin-btn update-btn"
+            >상품 수정</a
+          >
+          <a href="delete.html" class="admin-btn delete-btn"
+            >상품 삭제</a
+          >
+        </div>
+
+        <div class="product-list-section">
+    <h3>현재 등록된 상품 목록</h3>
+    <table class="product-table">
+        <thead>
+            <tr>
+                <th>이미지</th>
+                <th>상품명</th>
+                <th>가격</th>
+                <th>카테고리</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><div style="width:50px; height:50px; background:#eee; margin:auto;">이미지</div></td>
+                <td>홈런볼 43g</td>
+                <td>1,800원</td>
+                <td>과자</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+        <div class="move-page">
+          <a href="main.html" class="move-btn">← 메인으로 이동</a>
+        </div>
+      </section>
+    </main>
+  </div>
+    <script src="admin.js"></script>
+  </body>
+</html>
